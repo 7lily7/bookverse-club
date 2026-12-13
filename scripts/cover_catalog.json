@@ -281,4 +281,59 @@
     "isbn": "9780142437179",
     "path": "assets/books/76.jpg"
   }
+,
+  {
+    "title": "Flipped",
+    "author": "Wendelin Van Draanen",
+    "isbn": "9780375825446",
+    "path": "assets/covers/2027-01-2.jpg"
+  },
+  {
+    "title": "Nocturnes",
+    "author": "Kazuo Ishiguro",
+    "isbn": "9780307455789",
+    "path": "assets/covers/nocturnes.jpg"
+  },
+  {
+    "title": "The Wind in the Willows",
+    "author": "Kenneth Grahame",
+    "isbn": null,
+    "path": "assets/books/289.jpg"
+  },
+  {
+    "title": "Sense and Sensibility",
+    "author": "Jane Austen",
+    "isbn": null,
+    "path": "assets/books/161.jpg"
+  },
+  {
+    "title": "Emma",
+    "author": "Jane Austen",
+    "isbn": null,
+    "path": "assets/books/158.jpg"
+  },
+  {
+    "title": "Northanger Abbey",
+    "author": "Jane Austen",
+    "isbn": null,
+    "path": "assets/books/121.jpg"
+  },
+  {
+    "title": "Persuasion",
+    "author": "Jane Austen",
+    "isbn": null,
+    "path": "assets/books/105.jpg"
+  },
+  {
+    "title": "Mansfield Park",
+    "author": "Jane Austen",
+    "isbn": null,
+    "path": "assets/books/141.jpg"
+  },
+  {
+    "title": "Middlemarch",
+    "author": "George Eliot",
+    "isbn": null,
+    "path": "assets/books/145.jpg"
+  }
 ]
